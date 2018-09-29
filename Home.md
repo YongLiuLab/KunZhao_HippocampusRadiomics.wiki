@@ -11,7 +11,7 @@ Code will be released soon.
 
 •If you like, you can contact Yong Liu (yliu@nlpr.ia.ac.cn) for more detail about data informations
 
-•You also can Download the subregions of the hippocampus for all the subjects for your own study. Please remember to email Yong Liu for detail information.
+•You also can [Downlaod](http://ddl.escience.cn/f/Q3mn)the subregions of the hippocampus for all the subjects for your own study. Please remember to email Yong Liu for detail information.
 
 
 
